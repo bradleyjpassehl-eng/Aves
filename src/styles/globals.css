@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  @apply bg-aves-black text-aves-platinum font-sans;
+}
+
+body {
+  @apply min-h-screen;
+}
+
+a {
+  @apply text-aves-gold hover:text-aves-platinum transition-colors;
+}
+
+.page {
+  @apply min-h-screen bg-aves-black text-aves-platinum;
+}
+
+.section {
+  @apply max-w-5xl mx-auto px-6 py-16;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-semibold tracking-wide mb-6 text-aves-platinum;
+}
+
+.section-subtitle {
+  @apply text-aves-gold uppercase text-xs tracking-[0.3em] mb-2;
+}
+
+.section-body {
+  @apply text-sm md:text-base leading-relaxed text-aves-platinum/80;
+}
+
+.nav-link {
+  @apply text-xs md:text-sm tracking-[0.25em] uppercase text-aves-platinum/70 hover:text-aves-gold transition-colors;
+}
+
+.btn-primary {
+  @apply inline-flex items-center px-6 py-3 border border-aves-gold text-aves-gold uppercase text-xs tracking-[0.3em] hover:bg-aves-gold hover:text-aves-black transition-colors;
+}
